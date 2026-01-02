@@ -1,0 +1,16 @@
+{
+  "name": "Task Management System",
+  "short_name": "TaskManager",
+  "description": "A comprehensive task management system built with MERN stack",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#3B82F6",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
